@@ -58,28 +58,3 @@ class Audio {
 };
 
 #endif
-
-
-/*
-######################Teoria############################
-///////////////Que es un .h o .hpp??????????
-Son archivos de cabezera. Ahi normalmente se declaran clases. El .hpp te dice que existe y el .cpp
-te dice como funciona.
-
-Convencion de sintaxis:
-.h----> C o C++
-.hpp--->c++
-
-/////////////Sobrecarga de operadores////////////////////////
-Sobrecargar un operador significa enseniarle a C++ como usar un operador con tus propios objetos
-Ejemplo: 
-        Mal: C++ no sabe como imprimir un Audio
-    Audio pista;
-    std::cout<<pista;
-        bien: difinirlos
-    std::ostream & operator<<(std::ostream & os, const Audio& audio)
-
-////////////enum class///////////////
-Genera un nuevo tipo de dato que puede guerdar solo las opciones internas.
-
-*/
